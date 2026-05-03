@@ -1,17 +1,17 @@
-*{
+* {
     margin: 0;
     padding: 0;
-     box-sizing: border-box;
-  font-family: Arial, sans-serif;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
 }
 
-main{
+main {
     background-image: url("https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f562aaf4-5dbb-4603-a32b-6ef6c2230136/dh0w8qv-9d8ee6b2-b41a-4681-ab9b-8a227560dc75.jpg/v1/fill/w_1192,h_670,q_70,strp/the_netflix_login_background__canada__2024___by_logofeveryt_dh0w8qv-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6Ii9mL2Y1NjJhYWY0LTVkYmItNDYwMy1hMzJiLTZlZjZjMjIzMDEzNi9kaDB3OHF2LTlkOGVlNmIyLWI0MWEtNDY4MS1hYjliLThhMjI3NTYwZGM3NS5qcGciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.FScrpAAFnKqBVKwe2syeiOww6mfH6avq-DRHZ_uFVNw");
     height: 80vh;
-    
+
 }
 
-main .background{
+main .background {
     height: 80vh;
     width: 100%;
     background-color: black;
@@ -21,77 +21,104 @@ main .background{
 }
 
 .navbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 16px 50px;
-  position: absolute;
-  width: 100%;
-  top: 0;
-  z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 50px;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    z-index: 10;
 }
 
 .logo {
-  color: #e50914;
-  font-size: 36px;
-  letter-spacing: 2px;
+    color: #e50914;
+    font-size: 36px;
+    letter-spacing: 2px;
 }
 
 .sign-in-btn {
-  background-color: #e50914;
-  color: white;
-  border: none;
-  padding: 8px 18px;
-  border-radius: 4px;
-  font-size: 15px;
-  cursor: pointer;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
 }
 
 .sign-in-btn:hover {
-  background-color: #b20710;
+    background-color: #b20710;
 }
 
 .hero {
-  position: relative;
-  height: 100vh;
-  background-size: cover;
-  background-position: center;
+    position: relative;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
 }
 
 .hero-overlay {
-  position: absolute;
-  inset: 0;
-  background-color: rgba(0, 0, 0, 0.65);
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.65);
 }
 
 .hero-content {
-  position: relative;
-  z-index: 5;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  height: 100%;
-  text-align: center;
-  color: white;
-  padding: 0 20px;
+    position: relative;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
 }
 
 .hero-content h1 {
-  font-size: 48px;
-  max-width: 700px;
-  line-height: 1.2;
+    font-size: 48px;
+    max-width: 700px;
+    line-height: 1.2;
 }
 
 .hero-content p {
-  font-size: 22px;
-  margin-top: 16px;
+    font-size: 22px;
+    margin-top: 16px;
 }
 
 .sub-text {
-  font-size: 18px !important;
-  margin-top: 10px;
+    font-size: 18px !important;
+    margin-top: 10px;
 }
 
+.email-form {
+    display: flex;
+    margin-top: 24px;
+    gap: 8px;
+}
 
+.email-form input {
+    padding: 14px 18px;
+    width: 320px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    outline: none;
+}
 
+.email-form button {
+    padding: 14px 24px;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    font-size: 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.email-form button:hover {
+    background-color: #b20710;
+}
